@@ -2,6 +2,22 @@
 
 Small Windows app (VB.NET, .NET 10, WinForms) that checks whether your protection reacts.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/results.png" alt="Security Test showing a score of 87 with the antivirus results and the details panel" width="720">
+</p>
+
+<p align="center"><i>A finished test: score ring, summary cards, results grouped by area, and the details panel with Fix and Ignore.</i></p>
+
+<p align="center">
+  <img src="docs/screenshots/start-screen.png" alt="Security Test start screen in the dark theme" width="720">
+</p>
+
+<p align="center"><i>The start screen (dark theme; a light theme is one click away).</i></p>
+
+## What it checks
+
 - **Antivirus**: registered products (also third-party), Microsoft Defender state, and the harmless EICAR test file in four forms (file, renamed .txt, inside a ZIP, web download) with the time the antivirus needed.
 - **Firewall**: registered products (also third-party), Windows Firewall profiles, outgoing connection tests, proxy / VPN.
 - **Windows protection**: UAC, SmartScreen, Secure Boot, BitLocker, TPM, restart pending.
